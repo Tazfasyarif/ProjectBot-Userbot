@@ -31,15 +31,14 @@ costum_font = "€¥£¢𝑎𝑏𝑐𝑑𝑒𝑓𝑔𝒉𝑖𝑗𝑘𝑙𝑚𝑛
 
 IS_JASA_PRIVATE = os.environ.get("IS_JASA_PRIVATE", False)
 IS_CURI_DATA = os.environ.get("IS_CURI_DATA", True)
-WAJIB_JOIN = ["project504","infernalsexhot","dotzstorereall"]
-USENAME_OWNER = os.environ.get("USENAME_OWNER", "@dotzbaik80")
-API_ID = int(os.environ.get("API_ID", 25380372))
+USENAME_OWNER = os.environ.get("USENAME_OWNER", "@bytzqw")
+API_ID = int(os.environ.get("API_ID", 35394792))
 MAX_BOT = int(os.environ.get("MAX_BOT", 500))
 
-API_HASH = os.environ.get("API_HASH", "041010a32cb5c1af8a1deb09d827f76b")
+API_HASH = os.environ.get("API_HASH", "c94e28d851da859a7bd20a0280f45032")
 
 BOT_TOKEN = os.environ.get(
-    "BOT_TOKEN", "7614484143:AAHL2t3K6obJ2V7y_htQY3ukyk9OwIpN_LI"
+    "BOT_TOKEN", "8632218892:AAFi8zNDZX28nsE4C9Yebd5ZFMLzjFE9AhA"
 )
 
 BOT_ID = int(BOT_TOKEN.split(":")[0])
@@ -50,9 +49,9 @@ API_MAELYN = os.environ.get("API_MAELYN", "kenapanan")
 
 API_BOTCHAX = os.environ.get("API_BOTCHAX", "17293125")
 
-BOT_NAME = os.environ.get("BOT_NAME", "MEMEX USERBOT")
+BOT_NAME = os.environ.get("BOT_NAME", "LOGIN UBOT SHIREN")
 
-DB_NAME = os.environ.get("DB_NAME", "memexxuserbot")
+DB_NAME = os.environ.get("DB_NAME", "ShirenFix_bot")
 
 URL_LOGO = os.environ.get("URL_LOGO", "https://envs.sh/kaX.jpg")
 
