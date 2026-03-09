@@ -38,7 +38,7 @@ MAX_BOT = int(os.environ.get("MAX_BOT", 500))
 API_HASH = os.environ.get("API_HASH", "c94e28d851da859a7bd20a0280f45032")
 
 BOT_TOKEN = os.environ.get(
-    "BOT_TOKEN", "8632218892:AAFi8zNDZX28nsE4C9Yebd5ZFMLzjFE9AhA"
+    "BOT_TOKEN", "8632218892:AAHlLDQCT93v6Yu2jySYSFUKpDFKwclawnY"
 )
 
 BOT_ID = int(BOT_TOKEN.split(":")[0])

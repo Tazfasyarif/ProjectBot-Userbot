@@ -41,5 +41,5 @@ geopy
 cloudscraper25
 navygram
 git+https://github.com/google-gemini/generative-ai-python.git@main
-git+https://github.com/naya1503/hydrogram@dev
+hydrogram
 git+https://github.com/yt-dlp/yt-dlp@master
