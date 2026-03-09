@@ -1,1 +1,1 @@
-worker: python src.py
+worker: bash start.sh
